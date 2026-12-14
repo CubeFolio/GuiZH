@@ -1,0 +1,15 @@
+{
+  "slug": "GuiZH",
+  "name": "桂子航",
+  "englishName": "Zihang Gui",
+  "wcaId": "2025GUIZ01",
+  "ccsId": "8700000000000004425",
+  "ccaId": "10644",
+  "oneId": "13065",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
