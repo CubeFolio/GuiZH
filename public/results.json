@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-25T14:13:09.285Z",
+  "checkedAt": "2026-12-26T14:00:12.046Z",
   "profile": {
     "name": "桂子航",
     "englishName": "Zihang Gui",
@@ -1502,7 +1502,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "idle-skip",
+    "lastCheckMode": "event-day-roster-skip",
     "competitions": [
       {
         "id": "194",
