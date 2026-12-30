@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-29T20:54:08.344Z",
+  "checkedAt": "2026-12-30T20:21:13.777Z",
   "profile": {
     "name": "桂子航",
     "englishName": "Zihang Gui",
@@ -1368,6 +1368,25 @@
       "official": "https://www.worldcubeassociation.org/competitions/NanchangWinter2025/results/all"
     },
     {
+      "id": "ccs-8713900000000001569",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动（富平站）个人全能+团体",
+      "city": "陕西省渭南市富平县城市文化中心（剧场）",
+      "country": "CN",
+      "date": "2025-10-17",
+      "event": "all_around",
+      "eventName": "多项全能",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 12676,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000236/results"
+    },
+    {
       "id": "one-1431-2-r1",
       "source": "地方赛",
       "platform": "One魔方",
@@ -1497,8 +1516,15 @@
   ],
   "ccs": {
     "status": "published",
-    "competitions": [],
-    "message": "已自动同步 3 条 CCS（棋牌中心）公开记录。"
+    "competitions": [
+      {
+        "id": "8710100000000000236",
+        "name": "2025年中国魔方运动巡回赛系列活动（富平站）个人全能+团体",
+        "startDate": "2025-10-17",
+        "endDate": "2025-10-19"
+      }
+    ],
+    "message": "已自动同步 4 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
@@ -1773,10 +1799,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000234 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000234/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000236 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000236/results"
     },
     {
       "type": "warn",
